@@ -1,0 +1,20 @@
+{
+"name": "わくわく たっちしりとり",
+"short_name": "たっちしりとり",
+"description": "4さいから あそべる かわいい たっちしりとり あぷり",
+"start_url": "./index.html",
+"scope": "./",
+"display": "standalone",
+"orientation": "portrait",
+"background_color": "#FFF9E6",
+"theme_color": "#FFF6D6",
+"lang": "ja",
+"icons": [
+{
+"src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 180'%3E%3Crect width='180' height='180' rx='36' fill='%23FFF6D6'/%3E%3Ccircle cx='90' cy='90' r='72' fill='%23FFE3EC'/%3E%3Cpath d='M90 52 C64 42 38 66 44 102 C49 130 70 146 90 141 C110 146 131 130 136 102 C142 66 116 42 90 52 Z' fill='%23FF5C77' stroke='%23D63653' stroke-width='5'/%3E%3Cpath d='M90 52 Q94 34 104 28' fill='none' stroke='%238C5A3C' stroke-width='7' stroke-linecap='round'/%3E%3Cellipse cx='113' cy='40' rx='18' ry='10' transform='rotate(-22 113 40)' fill='%236EE08E' stroke='%2336A856' stroke-width='4'/%3E%3Ccircle cx='68' cy='79' r='8' fill='%23FFFFFF' opacity='0.55'/%3E%3Ccircle cx='76' cy='100' r='5' fill='%234A3B32'/%3E%3Ccircle cx='104' cy='100' r='5' fill='%234A3B32'/%3E%3Cpath d='M82 110 Q90 118 98 110' fill='none' stroke='%234A3B32' stroke-width='4.5' stroke-linecap='round'/%3E%3C/svg%3E",
+"sizes": "192x192 512x512",
+"type": "image/svg+xml",
+"purpose": "any"
+}
+]
+}
